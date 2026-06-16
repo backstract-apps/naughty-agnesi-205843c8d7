@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: naughty-agnesi-205843c8d7-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: naughty-agnesi-205843c8d7
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
